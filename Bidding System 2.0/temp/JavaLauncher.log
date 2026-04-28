@@ -1,0 +1,18 @@
+[2026/04/27 22:14:16.317, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/04/27 22:14:16.367, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={7AC0DED7-7B0B-5E37-B366-CEF8BE7F4CDE}; type=1
+[2026/04/27 22:14:16.367, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {7AC0DED7-7B0B-5E37-B366-CEF8BE7F4CDE} Java installation
+[2026/04/27 22:14:16.369, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {7AC0DED7-7B0B-5E37-B366-CEF8BE7F4CDE} Java installation
+[2026/04/27 22:14:16.369, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({7AC0DED7-7B0B-5E37-B366-CEF8BE7F4CDE})
+[2026/04/27 22:14:16.391, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(25.0.2+10|25.0.2+10|JDK|64bit|D:\.vscode|{7AC0DED7-7B0B-5E37-B366-CEF8BE7F4CDE}|-10|)
+[2026/04/27 22:14:16.405, java.exe (PID: 5676, TID: 10084), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/04/27 22:14:16.430, java.exe (PID: 5676, TID: 10084), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(D:\.vscode\bin\java.exe, D:\.vscode\bin\java.exe -version) succeeded; PID=15812
+[2026/04/27 22:14:16.639, java.exe (PID: 5676, TID: 10084), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=15812 terminated. Exit code=0

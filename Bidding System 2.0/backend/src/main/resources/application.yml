@@ -1,0 +1,25 @@
+server:
+  port: ${PORT:8084}
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:h2:file:${CLEARBID_DATA_DIR:./data}/clearbid;DB_CLOSE_ON_EXIT=FALSE}
+    driver-class-name: ${SPRING_DATASOURCE_DRIVER_CLASS_NAME:org.h2.Driver}
+    username: ${SPRING_DATASOURCE_USERNAME:sa}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+  h2:
+    console:
+      enabled: ${CLEARBID_H2_CONSOLE_ENABLED:false}
+      path: /h2-console
+
+clearbid:
+  session-hours: ${CLEARBID_SESSION_HOURS:12}
+  seed-demo-data: ${CLEARBID_SEED_DEMO_DATA:false}
