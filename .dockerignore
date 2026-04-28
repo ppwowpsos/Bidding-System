@@ -1,0 +1,10 @@
+.git
+**/target
+**/logs
+**/temp
+*.log
+*.pdf
+*.pptx
+*.iml
+.vscode/
+.idea/

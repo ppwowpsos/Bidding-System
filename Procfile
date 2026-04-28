@@ -1,1 +1,1 @@
-web: java -jar backend/target/clearbid.jar
+web: cd "Bidding System 2.0/backend" && java -jar target/clearbid.jar
